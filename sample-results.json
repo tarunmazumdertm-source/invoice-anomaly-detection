@@ -1,0 +1,63 @@
+{
+  "project": "Invoice anomaly detection — accounts payable",
+  "data": "Synthetic invoices with injected unusual patterns; not real fraud data.",
+  "evaluation": {
+    "average_precision": 0.5873184950704426,
+    "precision": 0.4777777777777778,
+    "recall": 0.8431372549019608,
+    "review_rate": 0.1125,
+    "test_count": 800
+  },
+  "split": "Clean synthetic training records; validation score quantile sets review capacity; independent test.",
+  "example_reviews": [
+    {
+      "log_amount": 8.049,
+      "po_amount_ratio": 1.512,
+      "payment_due_days": 33,
+      "duplicate_reference": 1,
+      "invoice_id": "DEMO-0534",
+      "anomaly_score": 0.711
+    },
+    {
+      "log_amount": 6.535,
+      "po_amount_ratio": 0.991,
+      "payment_due_days": 1,
+      "duplicate_reference": 1,
+      "invoice_id": "DEMO-0608",
+      "anomaly_score": 0.698
+    },
+    {
+      "log_amount": 6.723,
+      "po_amount_ratio": 0.994,
+      "payment_due_days": 1,
+      "duplicate_reference": 1,
+      "invoice_id": "DEMO-0150",
+      "anomaly_score": 0.681
+    },
+    {
+      "log_amount": 7.301,
+      "po_amount_ratio": 0.972,
+      "payment_due_days": 1,
+      "duplicate_reference": 1,
+      "invoice_id": "DEMO-0381",
+      "anomaly_score": 0.676
+    },
+    {
+      "log_amount": 5.652,
+      "po_amount_ratio": 1.546,
+      "payment_due_days": 37,
+      "duplicate_reference": 0,
+      "invoice_id": "DEMO-0238",
+      "anomaly_score": 0.673
+    },
+    {
+      "log_amount": 7.98,
+      "po_amount_ratio": 0.989,
+      "payment_due_days": 1,
+      "duplicate_reference": 1,
+      "invoice_id": "DEMO-0169",
+      "anomaly_score": 0.672
+    }
+  ],
+  "decision": "Flag records for accounts-payable review. Never label a supplier fraudulent or block payment automatically."
+}
